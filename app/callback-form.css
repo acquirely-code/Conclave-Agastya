@@ -176,7 +176,7 @@
 }
 @media (max-width: 1024px) {
   body:has(.callback-sticky) {
-    padding-bottom: 68px;
+    padding-bottom: 76px;
   }
   .callback-sticky {
     display: flex;
@@ -217,8 +217,10 @@
   .callback-sticky a.callback-sticky__book,
   .callback-sticky a.callback-sticky__book:hover,
   .callback-sticky a.callback-sticky__book:focus {
+    padding: 15px 6px;
     background: #fff;
     color: #f66e1f;
+    font-size: clamp(17px, 5vw, 20px);
   }
 }
 @media (max-width: 359px) {
