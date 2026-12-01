@@ -2010,7 +2010,7 @@
          "id": "aa02b55",
          "elType": "widget",
          "settings": {
-          "editor": "<h4>16500 + GST</h4>",
+          "editor": "<h4>Few seats available on request</h4>",
           "typography_typography": "custom",
           "typography_font_family": "Lato",
           "typography_font_size": {
@@ -2056,68 +2056,6 @@
            "bottom": "0",
            "left": "0",
            "isLinked": false
-          }
-         },
-         "elements": [],
-         "widgetType": "text-editor"
-        },
-        {
-         "id": "ef9cc00",
-         "elType": "widget",
-         "settings": {
-          "editor": "<p>Limited Seats</p>",
-          "typography_typography": "custom",
-          "typography_font_family": "Lato",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 20,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "text_color": "#FFFFFF",
-          "_element_width": "auto",
-          "_element_custom_width": {
-           "unit": "%",
-           "size": 16,
-           "sizes": []
-          },
-          "_flex_align_self": "center",
-          "align": "center",
-          "_padding": {
-           "unit": "px",
-           "top": "20",
-           "right": "0",
-           "bottom": "0",
-           "left": "0",
-           "isLinked": false
-          },
-          "align_mobile": "start",
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "_margin_mobile": {
-           "unit": "px",
-           "top": "9",
-           "right": "0",
-           "bottom": "0",
-           "left": "0",
-           "isLinked": false
-          },
-          "_padding_mobile": {
-           "unit": "px",
-           "top": "0",
-           "right": "0",
-           "bottom": "0",
-           "left": "0",
-           "isLinked": false
-          },
-          "_element_width_mobile": "initial",
-          "_element_custom_width_mobile": {
-           "unit": "px",
-           "size": 197,
-           "sizes": []
           }
          },
          "elements": [],
