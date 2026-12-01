@@ -2529,7 +2529,7 @@
          "settings": {
           "text": "Book My Seat",
           "link": {
-           "url": "https://rzp.io/rzp/ELC2026",
+           "url": "",
            "is_external": "",
            "nofollow": "",
            "custom_attributes": ""
@@ -2547,7 +2547,7 @@
           },
           "__dynamic__": [],
           "hover_color": "#FFFFFF",
-          "border_color": "#FF7D32",
+          "border_color": "#9E9E9E",
           "border_width": {
            "unit": "px",
            "top": "7",
@@ -2589,22 +2589,133 @@
           "size": "md",
           "text_padding_mobile": {
            "unit": "px",
-           "top": "14",
-           "right": "28",
-           "bottom": "14",
-           "left": "28",
+           "top": "10",
+           "right": "18",
+           "bottom": "10",
+           "left": "18",
            "isLinked": false
           },
           "typography_typography": "custom",
           "typography_font_family": "Lato",
           "typography_font_size": {
            "unit": "px",
-           "size": 22,
+           "size": 18,
            "sizes": []
           },
           "typography_font_weight": "600",
           "button_text_color": "#FFFFFF",
-          "background_color": "#F66E1F",
+          "background_color": "#9E9E9E",
+          "button_background_hover_color": "#9E9E9E",
+          "button_hover_border_color": "#9E9E9E",
+          "selected_icon": {
+           "value": {
+            "url": "/wp-content/uploads/2026/07/Arrow-2.svg",
+            "id": 19
+           },
+           "library": "svg"
+          },
+          "icon_align": "row-reverse",
+          "border_border": "solid",
+          "text_padding": {
+           "unit": "px",
+           "top": "8",
+           "right": "8",
+           "bottom": "8",
+           "left": "8",
+           "isLinked": true
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "_css_classes": "is-disabled"
+         },
+         "elements": [],
+         "widgetType": "button"
+        },
+        {
+         "id": "dcdab95",
+         "elType": "widget",
+         "settings": {
+          "text": "Request A Call Back",
+          "link": {
+           "url": "#request-call",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "border_radius": {
+           "unit": "px",
+           "top": "32",
+           "right": "32",
+           "bottom": "32",
+           "left": "32",
+           "isLinked": "1"
+          },
+          "__globals__": {
+           "typography_typography": ""
+          },
+          "__dynamic__": [],
+          "hover_color": "#FFFFFF",
+          "border_color": "#FFFFFF",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": "1"
+          },
+          "icon_indent": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "5",
+           "right": "5",
+           "bottom": "5",
+           "left": "5",
+           "isLinked": true
+          },
+          "_padding_tablet": {
+           "unit": "%",
+           "top": "",
+           "right": "",
+           "bottom": "",
+           "left": "",
+           "isLinked": "1"
+          },
+          "_padding_mobile": {
+           "unit": "%",
+           "top": "",
+           "right": "",
+           "bottom": "",
+           "left": "",
+           "isLinked": "1"
+          },
+          "align": "center",
+          "size": "md",
+          "text_padding_mobile": {
+           "unit": "px",
+           "top": "10",
+           "right": "18",
+           "bottom": "10",
+           "left": "18",
+           "isLinked": false
+          },
+          "typography_typography": "custom",
+          "typography_font_family": "Lato",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "button_text_color": "#FFFFFF",
+          "background_color": "#F66E1F00",
           "button_background_hover_color": "#F66E1F",
           "button_hover_border_color": "#F66E1F",
           "selected_icon": {
@@ -2618,16 +2729,29 @@
           "border_border": "solid",
           "text_padding": {
            "unit": "px",
-           "top": "16",
-           "right": "36",
-           "bottom": "16",
-           "left": "36",
-           "isLinked": false
+           "top": "8",
+           "right": "8",
+           "bottom": "8",
+           "left": "8",
+           "isLinked": true
           },
-          "typography_font_size_mobile": {
+          "_border_border": "solid",
+          "_border_width": {
            "unit": "px",
-           "size": 20,
-           "sizes": []
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "_border_color": "#FFFFFF",
+          "_border_radius": {
+           "unit": "px",
+           "top": "32",
+           "right": "32",
+           "bottom": "32",
+           "left": "32",
+           "isLinked": true
           }
          },
          "elements": [],
@@ -8564,6 +8688,116 @@
         }
        ],
        "isInner": true
+      },
+      {
+       "id": "079831c",
+       "elType": "widget",
+       "settings": {
+        "text": "Request A Call Back",
+        "link": {
+         "url": "#request-call",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "border_radius": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": "1"
+        },
+        "__globals__": {
+         "typography_typography": ""
+        },
+        "__dynamic__": [],
+        "hover_color": "#FFFFFF",
+        "border_color": "#FF7D32",
+        "border_width": {
+         "unit": "px",
+         "top": "7",
+         "right": "7",
+         "bottom": "7",
+         "left": "7",
+         "isLinked": "1"
+        },
+        "icon_indent": {
+         "unit": "px",
+         "size": 10,
+         "sizes": []
+        },
+        "_padding": {
+         "unit": "%",
+         "top": "",
+         "right": "",
+         "bottom": "",
+         "left": "",
+         "isLinked": true
+        },
+        "_padding_tablet": {
+         "unit": "%",
+         "top": "",
+         "right": "",
+         "bottom": "",
+         "left": "",
+         "isLinked": "1"
+        },
+        "_padding_mobile": {
+         "unit": "%",
+         "top": "",
+         "right": "",
+         "bottom": "",
+         "left": "",
+         "isLinked": "1"
+        },
+        "align": "center",
+        "size": "md",
+        "text_padding_mobile": {
+         "unit": "px",
+         "top": "10",
+         "right": "18",
+         "bottom": "10",
+         "left": "18",
+         "isLinked": false
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Lato",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "button_text_color": "#FFFFFF",
+        "background_color": "#F66E1F",
+        "button_background_hover_color": "#F66E1F",
+        "button_hover_border_color": "#F66E1F",
+        "selected_icon": {
+         "value": {
+          "url": "/wp-content/uploads/2026/07/Arrow-2.svg",
+          "id": 19
+         },
+         "library": "svg"
+        },
+        "icon_align": "row-reverse",
+        "border_border": "solid",
+        "text_padding": {
+         "unit": "px",
+         "top": "8",
+         "right": "8",
+         "bottom": "8",
+         "left": "8",
+         "isLinked": true
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "button"
       },
       {
        "id": "9bb7c30",
@@ -26222,7 +26456,7 @@
            "settings": {
             "text": "Reserve My Seat",
             "link": {
-             "url": "https://rzp.io/rzp/ELC2026",
+             "url": "",
              "is_external": "",
              "nofollow": "",
              "custom_attributes": ""
@@ -26240,7 +26474,7 @@
             },
             "__dynamic__": [],
             "hover_color": "#FFFFFF",
-            "border_color": "#FF7D32",
+            "border_color": "#9E9E9E",
             "border_width": {
              "unit": "px",
              "top": "7",
@@ -26297,9 +26531,9 @@
             },
             "typography_font_weight": "600",
             "button_text_color": "#FFFFFF",
-            "background_color": "#F66E1F",
-            "button_background_hover_color": "#F66E1F",
-            "button_hover_border_color": "#F66E1F",
+            "background_color": "#9E9E9E",
+            "button_background_hover_color": "#9E9E9E",
+            "button_hover_border_color": "#9E9E9E",
             "selected_icon": {
              "value": {
               "url": "/wp-content/uploads/2026/07/Arrow-2.svg",
@@ -26315,6 +26549,135 @@
              "right": "16",
              "bottom": "16",
              "left": "16",
+             "isLinked": true
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "_css_classes": "is-disabled"
+           },
+           "elements": [],
+           "widgetType": "button"
+          },
+          {
+           "id": "9b36952",
+           "elType": "widget",
+           "settings": {
+            "text": "Request A Call Back",
+            "link": {
+             "url": "#request-call",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "border_radius": {
+             "unit": "px",
+             "top": "32",
+             "right": "32",
+             "bottom": "32",
+             "left": "32",
+             "isLinked": "1"
+            },
+            "__globals__": {
+             "typography_typography": ""
+            },
+            "__dynamic__": [],
+            "hover_color": "#FFFFFF",
+            "border_color": "#F66E1F",
+            "border_width": {
+             "unit": "px",
+             "top": "1",
+             "right": "1",
+             "bottom": "1",
+             "left": "1",
+             "isLinked": "1"
+            },
+            "icon_indent": {
+             "unit": "px",
+             "size": 10,
+             "sizes": []
+            },
+            "_padding": {
+             "unit": "px",
+             "top": "5",
+             "right": "5",
+             "bottom": "5",
+             "left": "5",
+             "isLinked": true
+            },
+            "_padding_tablet": {
+             "unit": "%",
+             "top": "",
+             "right": "",
+             "bottom": "",
+             "left": "",
+             "isLinked": "1"
+            },
+            "_padding_mobile": {
+             "unit": "%",
+             "top": "",
+             "right": "",
+             "bottom": "",
+             "left": "",
+             "isLinked": "1"
+            },
+            "align": "justify",
+            "size": "md",
+            "text_padding_mobile": {
+             "unit": "px",
+             "top": "10",
+             "right": "18",
+             "bottom": "10",
+             "left": "18",
+             "isLinked": false
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Lato",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "typography_font_weight": "600",
+            "button_text_color": "#F66E1F",
+            "background_color": "#F66E1F00",
+            "button_background_hover_color": "#F66E1F",
+            "button_hover_border_color": "#F66E1F",
+            "selected_icon": {
+             "value": {
+              "url": "/wp-content/uploads/2026/07/Arrow-2.svg",
+              "id": 19
+             },
+             "library": "svg"
+            },
+            "icon_align": "row-reverse",
+            "border_border": "solid",
+            "text_padding": {
+             "unit": "px",
+             "top": "17",
+             "right": "17",
+             "bottom": "17",
+             "left": "17",
+             "isLinked": true
+            },
+            "_border_border": "solid",
+            "_border_width": {
+             "unit": "px",
+             "top": "1",
+             "right": "1",
+             "bottom": "1",
+             "left": "1",
+             "isLinked": true
+            },
+            "_border_color": "#F66E1F",
+            "_border_radius": {
+             "unit": "px",
+             "top": "32",
+             "right": "32",
+             "bottom": "32",
+             "left": "32",
              "isLinked": true
             },
             "typography_font_size_mobile": {
