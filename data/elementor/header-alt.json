@@ -386,7 +386,7 @@
        "settings": {
         "text": "Reserve My Seat",
         "link": {
-         "url": "",
+         "url": "https://rzp.io/rzp/ELC2026",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -404,7 +404,7 @@
         },
         "__dynamic__": [],
         "hover_color": "#FFFFFF",
-        "border_color": "#9E9E9E",
+        "border_color": "#FF7D32",
         "border_width": {
          "unit": "px",
          "top": "7",
@@ -461,9 +461,9 @@
         },
         "typography_font_weight": "600",
         "button_text_color": "#FFFFFF",
-        "background_color": "#9E9E9E",
-        "button_background_hover_color": "#9E9E9E",
-        "button_hover_border_color": "#9E9E9E",
+        "background_color": "#F66E1F",
+        "button_background_hover_color": "#F66E1F",
+        "button_hover_border_color": "#F66E1F",
         "hide_tablet": "hidden-tablet",
         "hide_mobile": "hidden-mobile",
         "selected_icon": {
@@ -482,8 +482,7 @@
          "bottom": "10",
          "left": "10",
          "isLinked": true
-        },
-        "_css_classes": "is-disabled"
+        }
        },
        "elements": [],
        "widgetType": "button"
