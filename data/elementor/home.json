@@ -16515,6 +16515,592 @@
               }
              ],
              "isInner": true
+            },
+            {
+             "id": "94720bf",
+             "elType": "container",
+             "settings": {
+              "content_width": "full",
+              "width": {
+               "unit": "custom",
+               "size": "100",
+               "sizes": []
+              },
+              "width_tablet": {
+               "unit": "custom",
+               "size": "100%",
+               "sizes": []
+              },
+              "width_mobile": {
+               "unit": "custom",
+               "size": "auto",
+               "sizes": []
+              },
+              "grid_column": "custom",
+              "grid_column_custom": "auto / auto",
+              "grid_row": "custom",
+              "grid_row_custom": "auto / auto",
+              "grid_column_tablet": "custom",
+              "grid_column_custom_tablet": "auto / auto",
+              "grid_column_mobile": "custom",
+              "grid_column_custom_mobile": "auto / auto",
+              "grid_row_tablet": "custom",
+              "grid_row_custom_tablet": "auto / auto",
+              "grid_row_mobile": "custom",
+              "grid_row_custom_mobile": "auto / auto",
+              "flex_direction": "column",
+              "flex_justify_content": "flex-start",
+              "flex_wrap_mobile": "nowrap",
+              "background_background": "classic",
+              "background_color": "rgb(255, 255, 255)",
+              "border_radius": {
+               "unit": "custom",
+               "top": "4px",
+               "right": "4px",
+               "bottom": "4px",
+               "left": "4px",
+               "isLinked": false
+              },
+              "margin": {
+               "unit": "custom",
+               "top": "0px",
+               "right": "0px",
+               "bottom": "0px",
+               "left": "0px",
+               "isLinked": false
+              },
+              "margin_tablet": {
+               "unit": "custom",
+               "top": "0px",
+               "right": "0px",
+               "bottom": "0px",
+               "left": "0px",
+               "isLinked": false
+              },
+              "margin_mobile": {
+               "unit": "custom",
+               "top": "0px",
+               "right": "0px",
+               "bottom": "0px",
+               "left": "0px",
+               "isLinked": false
+              },
+              "padding": {
+               "unit": "custom",
+               "top": "34px",
+               "right": "30px",
+               "bottom": "34px",
+               "left": "30px",
+               "isLinked": false
+              },
+              "padding_tablet": {
+               "unit": "custom",
+               "top": "34px",
+               "right": "30px",
+               "bottom": "34px",
+               "left": "30px",
+               "isLinked": false
+              },
+              "padding_mobile": {
+               "unit": "custom",
+               "top": "34px",
+               "right": "30px",
+               "bottom": "34px",
+               "left": "30px",
+               "isLinked": false
+              },
+              "flex_gap": {
+               "column": "0",
+               "row": "0",
+               "isLinked": false,
+               "unit": "px",
+               "size": "0"
+              },
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "0",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": false
+              },
+              "border_color": "rgb(225, 232, 236)",
+              "_flex_size": "none",
+              "__globals__": {
+               "border_color": ""
+              },
+              "presetTitle": "Container",
+              "presetIcon": "eicon-container",
+              "min_height": {
+               "unit": "px",
+               "size": 0,
+               "sizes": []
+              }
+             },
+             "elements": [
+              {
+               "id": "a52e574",
+               "elType": "container",
+               "settings": {
+                "content_width": "full",
+                "width": {
+                 "unit": "custom",
+                 "size": 273.997
+                },
+                "width_tablet": {
+                 "unit": "custom",
+                 "size": "54px",
+                 "sizes": []
+                },
+                "width_mobile": {
+                 "unit": "custom",
+                 "size": "54px",
+                 "sizes": []
+                },
+                "min_height": {
+                 "unit": "custom",
+                 "size": "64px",
+                 "sizes": []
+                },
+                "min_height_tablet": {
+                 "unit": "custom",
+                 "size": "54px",
+                 "sizes": []
+                },
+                "min_height_mobile": {
+                 "unit": "custom",
+                 "size": "54px",
+                 "sizes": []
+                },
+                "flex_direction": "row",
+                "flex_justify_content": "center",
+                "flex_align_items": "center",
+                "flex_wrap_mobile": "nowrap",
+                "background_background": "classic",
+                "background_color": "rgb(252, 239, 230)",
+                "border_radius": {
+                 "unit": "custom",
+                 "top": "50%",
+                 "right": "50%",
+                 "bottom": "50%",
+                 "left": "50%",
+                 "isLinked": false
+                },
+                "margin": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "22px",
+                 "left": "0px",
+                 "isLinked": true
+                },
+                "margin_tablet": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "22px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "margin_mobile": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "22px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "padding": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "0px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "padding_tablet": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "0px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "padding_mobile": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "0px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "flex_gap": {
+                 "column": "0",
+                 "row": "0",
+                 "isLinked": false,
+                 "unit": "px",
+                 "size": "0"
+                },
+                "_flex_grow": 0,
+                "_flex_size": "none",
+                "border_width": {
+                 "unit": "px",
+                 "top": 3,
+                 "right": 3,
+                 "bottom": 3,
+                 "left": 3,
+                 "isLinked": true
+                },
+                "border_color": "rgb(0, 0, 0)",
+                "custom_css": "selector{height: 54px;}",
+                "_element_width": "initial"
+               },
+               "elements": [
+                {
+                 "id": "a184551",
+                 "elType": "widget",
+                 "settings": {
+                  "image": {
+                   "url": "/wp-content/uploads/2026/12/MG-Subramanian.webp",
+                   "id": 1208,
+                   "size": "",
+                   "alt": "MG Subramanian",
+                   "source": "library"
+                  },
+                  "width_tablet": {
+                   "unit": "px",
+                   "size": "",
+                   "sizes": []
+                  },
+                  "width_mobile": {
+                   "unit": "px",
+                   "size": "",
+                   "sizes": []
+                  },
+                  "image_border_radius": {
+                   "unit": "px",
+                   "top": "100",
+                   "right": "100",
+                   "bottom": "100",
+                   "left": "100",
+                   "isLinked": true
+                  },
+                  "_element_width": "initial",
+                  "_element_custom_width": {
+                   "unit": "%",
+                   "size": 102.011
+                  },
+                  "_element_custom_width_mobile": {
+                   "unit": "%",
+                   "size": 100,
+                   "sizes": []
+                  },
+                  "_mask_switch": "yes",
+                  "image_size": "custom",
+                  "_flex_size": "none",
+                  "image_custom_dimension": {
+                   "width": "150",
+                   "height": "150"
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "image"
+                }
+               ],
+               "isInner": true
+              },
+              {
+               "id": "8d4ba50",
+               "elType": "widget",
+               "settings": {
+                "title": "<br>MG Subramanian",
+                "title_color": "rgb(6, 42, 56)",
+                "align": "start",
+                "header_size": "h3",
+                "typography_typography": "custom",
+                "typography_font_family": "Lato",
+                "typography_font_size": {
+                 "unit": "custom",
+                 "size": "20.48px",
+                 "sizes": []
+                },
+                "typography_line_height": {
+                 "unit": "custom",
+                 "size": "1.22",
+                 "sizes": []
+                },
+                "typography_font_weight": "900",
+                "typography_text_transform": "none",
+                "_margin": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "12px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "_margin_tablet": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "12px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "_margin_mobile": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "12px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "_padding": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "0px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "_padding_tablet": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "0px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "_padding_mobile": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "0px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "_border_radius": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "0px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "_border_width": {
+                 "unit": "px",
+                 "top": 3,
+                 "right": 3,
+                 "bottom": 3,
+                 "left": 3,
+                 "isLinked": true
+                },
+                "_border_color": "rgb(6, 42, 56)",
+                "_flex_grow": 0,
+                "_flex_size": "custom"
+               },
+               "elements": [],
+               "widgetType": "heading"
+              },
+              {
+               "id": "948bbb6",
+               "elType": "widget",
+               "settings": {
+                "title": "<span style=\"color:#F66E1F!important; font-weight:600 !important; line-height:1.15 !important; margin:0 !important; padding:0 !important\">Advisor, Agastya International Foundation</span>\n<br><br><span style=\"color: rgb(13, 13, 13); font-family: -apple-system-body, ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 16px; white-space: pre-line; background-color: rgb(252, 252, 252);\">MG Subramanian is an advisor to Agastya International Foundation. A graduate of IIT Madras (1973) and IIM Calcutta (1975), he held corporate leadership positions in manufacturing, business and product development, and customer service.<br><br>He has a longstanding interest in STEM learning and mentors Agastya’s programmes for highly able children. Through his Polya and LearnPhy projects, he is developing physics learning and problem-solving resources for Classes 11–12, emphasising conceptual understanding, visual and mathematical representations, and independent thinking.<br><br>He believes AI will make answers abundant. The new divide will be between those who ask questions worth answering and pursue the answers—and those who don’t. Education’s mission, from cradle to grave, is to make questioners and discoverers of us all.</span>",
+                "title_color": "rgb(92, 118, 131)",
+                "align": "start",
+                "header_size": "p",
+                "typography_typography": "custom",
+                "typography_font_family": "Lato",
+                "typography_font_size": {
+                 "unit": "custom",
+                 "size": "16.32px",
+                 "sizes": []
+                },
+                "typography_line_height": {
+                 "unit": "custom",
+                 "size": "1.5",
+                 "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "none",
+                "_margin": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "22px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "_margin_tablet": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "22px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "_margin_mobile": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "22px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "_padding": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "0px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "_padding_tablet": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "0px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "_padding_mobile": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "0px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "_border_radius": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "0px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "_border_width": {
+                 "unit": "px",
+                 "top": 3,
+                 "right": 3,
+                 "bottom": 3,
+                 "left": 3,
+                 "isLinked": true
+                },
+                "_border_color": "rgb(92, 118, 131)",
+                "_flex_size": "custom",
+                "__globals__": {
+                 "title_color": ""
+                },
+                "_flex_grow": ""
+               },
+               "elements": [],
+               "widgetType": "heading"
+              },
+              {
+               "id": "333db45",
+               "elType": "widget",
+               "settings": {
+                "title": "Confirmed",
+                "title_color": "rgb(0, 94, 131)",
+                "align": "start",
+                "header_size": "span",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                 "unit": "custom",
+                 "size": "10.56px",
+                 "sizes": []
+                },
+                "typography_line_height": {
+                 "unit": "custom",
+                 "size": "1.5",
+                 "sizes": []
+                },
+                "typography_letter_spacing": {
+                 "unit": "px",
+                 "size": 1,
+                 "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_transform": "uppercase",
+                "_background_background": "classic",
+                "_background_color": "rgb(234, 243, 246)",
+                "_margin": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "0px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "_margin_tablet": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "0px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "_margin_mobile": {
+                 "unit": "custom",
+                 "top": "0px",
+                 "right": "0px",
+                 "bottom": "0px",
+                 "left": "0px",
+                 "isLinked": false
+                },
+                "_padding": {
+                 "unit": "custom",
+                 "top": "8px",
+                 "right": "12px",
+                 "bottom": "8px",
+                 "left": "12px",
+                 "isLinked": false
+                },
+                "_padding_tablet": {
+                 "unit": "custom",
+                 "top": "8px",
+                 "right": "12px",
+                 "bottom": "8px",
+                 "left": "12px",
+                 "isLinked": false
+                },
+                "_padding_mobile": {
+                 "unit": "custom",
+                 "top": "8px",
+                 "right": "12px",
+                 "bottom": "8px",
+                 "left": "12px",
+                 "isLinked": false
+                },
+                "_border_radius": {
+                 "unit": "custom",
+                 "top": "2px",
+                 "right": "2px",
+                 "bottom": "2px",
+                 "left": "2px",
+                 "isLinked": false
+                },
+                "_border_border": "solid",
+                "_border_width": {
+                 "unit": "px",
+                 "top": 1,
+                 "right": 1,
+                 "bottom": 1,
+                 "left": 1,
+                 "isLinked": true
+                },
+                "_border_color": "rgb(203, 224, 232)",
+                "_flex_grow": 0,
+                "_flex_size": "custom"
+               },
+               "elements": [],
+               "widgetType": "heading"
+              }
+             ],
+             "isInner": true
             }
            ],
            "isInner": true
