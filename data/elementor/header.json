@@ -384,9 +384,9 @@
        "id": "34e4698",
        "elType": "widget",
        "settings": {
-        "text": "Request A Call Back",
+        "text": "Book My Seat",
         "link": {
-         "url": "#request-call",
+         "url": "https://rzp.io/rzp/ELC2026",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
