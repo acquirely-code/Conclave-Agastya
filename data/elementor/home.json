@@ -2011,6 +2011,7 @@
          "elType": "widget",
          "settings": {
           "editor": "<p>Last few seats are left</p>",
+          "hide_mobile": "hidden-mobile",
           "typography_typography": "custom",
           "typography_font_family": "Lato",
           "typography_font_size": {
@@ -2468,6 +2469,17 @@
         }
        },
        "elements": [
+        {
+         "id": "c5e7a1d",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Last few seats are left</p>",
+          "hide_desktop": "hidden-desktop",
+          "hide_tablet": "hidden-tablet"
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        },
         {
          "id": "f774b46",
          "elType": "widget",
